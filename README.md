@@ -1,1 +1,1 @@
-# -Publication-Secretary-Log
+# Publication-Secretary-Log
